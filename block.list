@@ -5,7 +5,9 @@
 #DOMAIN-SUFFIX,r.stripe.com
 #DOMAIN-SUFFIX,nexus-websocket-a.intercom.io
 
-DOMAIN-SUFFIX,wns.windows.com
+
 DOMAIN-SUFFIX,ads.mozilla.org
 DOMAIN-SUFFIX,xmind.ai
 DOMAIN-SUFFIX,ecs.office.com
+DOMAIN-SUFFIX,mobile.events.data.microsoft.com
+DOMAIN-SUFFIX,wns.windows.com
