@@ -15,6 +15,21 @@ GEOSITE,linkedin
 GEOSITE,reddit
 GEOSITE,tiktok
 GEOSITE,twitch
+GEOSITE,spotify
+GEOSITE,disney
+GEOSITE,hbo
+GEOSITE,openai
+GEOSITE,anthropic
+GEOSITE,category-ai-!cn
+GEOSITE,github
+GEOSITE,gitlab
+GEOSITE,docker
+GEOSITE,microsoft
+GEOSITE,apple
+GEOSITE,notion
+GEOSITE,wikipedia
+GEOSITE,medium
+GEOSITE,steam
 
 
 DOMAIN-SUFFIX,msn.com
