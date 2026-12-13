@@ -7,6 +7,14 @@ GEOSITE,netflix
 GEOSITE,cloudfront
 GEOSITE,twitter
 GEOSITE,ipinfo
+GEOSITE,whatsapp
+GEOSITE,instagram
+GEOSITE,discord
+GEOSITE,signal
+GEOSITE,linkedin
+GEOSITE,reddit
+GEOSITE,tiktok
+GEOSITE,twitch
 
 
 DOMAIN-SUFFIX,msn.com
